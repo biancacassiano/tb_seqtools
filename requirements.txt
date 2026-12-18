@@ -1,0 +1,5 @@
+# Dependências do tb_seqtools
+# O núcleo CLI (tb_seqtools.py) usa apenas biblioteca padrão do Python.
+# matplotlib é opcional para geração de gráficos no relatório.
+# streamlit é necessário apenas para a interface web (app.py).
+matplotlib

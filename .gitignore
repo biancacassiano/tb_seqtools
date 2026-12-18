@@ -1,0 +1,42 @@
+# Ambiente virtual Python
+venv/
+.venv/
+env/
+ENV/
+
+# Cache e arquivos temporários do Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Pastas de saída de execuções locais
+resultados/
+resultado/
+outputs/
+output/
+saidas/
+
+# Descomente a linha abaixo se não quiser versionar o relatório gerado na raiz
+# relatorio.html
+
+# Arquivos de ambiente e segredos (ex.: Streamlit)
+.env
+.streamlit/secrets.toml
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Arquivos de sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Pacotes compactados locais
+*.zip
+teste_h37rv/
+resultados_h37rv/

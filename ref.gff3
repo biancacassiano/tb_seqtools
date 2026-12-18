@@ -1,0 +1,6 @@
+##gff-version 3
+SINT_001	sint	CDS	151	690	.	+	0	ID=cds-SINT_0001;gene=rpoB;locus_tag=SINT_0001
+SINT_001	sint	CDS	841	1320	.	-	0	ID=cds-SINT_0002;gene=katG;locus_tag=SINT_0002
+SINT_001	sint	CDS	1471	1890	.	+	0	ID=cds-SINT_0003;gene=inhA;locus_tag=SINT_0003
+SINT_001	sint	CDS	2041	2400	.	-	0	ID=cds-SINT_0004;gene=pncA;locus_tag=SINT_0004
+SINT_001	sint	CDS	2551	3000	.	+	0	ID=cds-SINT_0005;gene=geneX;locus_tag=SINT_0005
